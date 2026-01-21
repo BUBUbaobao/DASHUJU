@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>使用指南 - 大数据知识测试系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            line-height: 1.8;
+            padding: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 3rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #ff6b35;
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+        }
+        h2 {
+            color: #004e89;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        h3 {
+            color: #333;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        p {
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        .highlight {
+            background: #fff3cd;
+            padding: 1rem;
+            border-left: 4px solid #f7b801;
+            margin: 1rem 0;
+        }
+        .success {
+            background: #d4edda;
+            padding: 1rem;
+            border-left: 4px solid #00d9a5;
+            margin: 1rem 0;
+        }
+        .step {
+            background: #f8f9fa;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 5px;
+        }
+        .step-number {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background: #ff6b35;
+            color: white;
+            text-align: center;
+            line-height: 30px;
+            border-radius: 50%;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Consolas', monospace;
+            color: #e83e8c;
+        }
+        .file-list {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 5px;
+            font-family: 'Consolas', monospace;
+        }
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, #ff6b35, #f7b801);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            margin: 1rem 0;
+            font-weight: bold;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+        }
+        ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        li {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 大数据知识测试系统</h1>
+        <p style="font-size: 1.2rem; color: #666;">一个包含94道大数据选择题的在线测试系统</p>
+
+        <div class="success">
+            <strong>✅ 系统已准备就绪！</strong><br>
+            本地测试地址：<a href="http://localhost:8000" target="_blank">http://localhost:8000</a>
+        </div>
+
+        <h2>📦 项目文件</h2>
+        <div class="file-list">
+必需文件（上传到GitHub）：<br>
+├── index.html &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# 主页面<br>
+├── styles.css &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# 样式文件<br>
+├── app.js &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# JavaScript逻辑<br>
+└── questions.json &nbsp;&nbsp;&nbsp;# 题目数据（94道题）
+        </div>
+
+        <h2>🚀 部署到GitHub Pages</h2>
+        
+        <div class="step">
+            <span class="step-number">1</span>
+            <strong>创建GitHub仓库</strong>
+            <ul>
+                <li>访问：<a href="https://github.com/new" target="_blank">https://github.com/new</a></li>
+                <li>仓库名称：<code>bigdata-quiz</code>（或任意名称）</li>
+                <li>选择 <code>Public</code>（公开）</li>
+                <li>点击 <strong>Create repository</strong></li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <span class="step-number">2</span>
+            <strong>上传文件</strong>
+            <ul>
+                <li>在仓库页面点击 <strong>uploading an existing file</strong></li>
+                <li>拖拽以下4个文件：
+                    <ul>
+                        <li><code>index.html</code></li>
+                        <li><code>styles.css</code></li>
+                        <li><code>app.js</code></li>
+                        <li><code>questions.json</code></li>
+                    </ul>
+                </li>
+                <li>点击 <strong>Commit changes</strong></li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <span class="step-number">3</span>
+            <strong>启用GitHub Pages</strong>
+            <ul>
+                <li>进入仓库的 <strong>Settings</strong> 页面</li>
+                <li>在左侧菜单找到 <strong>Pages</strong></li>
+                <li>Source 选择：<code>main</code> 分支</li>
+                <li>点击 <strong>Save</strong></li>
+                <li>等待1-2分钟后，会显示访问链接</li>
+            </ul>
+        </div>
+
+        <div class="success">
+            <strong>🎉 部署完成！</strong><br>
+            你的网站地址：<code>https://你的用户名.github.io/bigdata-quiz/</code>
+        </div>
+
+        <h2>✨ 系统功能</h2>
+        <ul>
+            <li><strong>6个测试分类</strong>：大数据计算、知识点测试、存储基础、NoSQL、多维数据分析、HBase</li>
+            <li><strong>全部测试模式</strong>：一次性测试所有94道题</li>
+            <li><strong>题目随机</strong>：每次测试题目顺序都不同</li>
+            <li><strong>实时进度</strong>：显示当前题号和进度条</li>
+            <li><strong>答题导航</strong>：支持上一题/下一题切换</li>
+            <li><strong>详细统计</strong>：显示分数、答对数、答错数、正确率</li>
+            <li><strong>错题回顾</strong>：查看所有答错的题目和正确答案</li>
+            <li><strong>响应式设计</strong>：支持手机、平板、电脑访问</li>
+        </ul>
+
+        <h2>📊 题目统计</h2>
+        <ul>
+            <li>大数据计算作业：14题</li>
+            <li>大数据知识点测试题：21题</li>
+            <li>大数据存储基础作业：12题</li>
+            <li>NoSQL作业：14题</li>
+            <li>多维数据分析作业：12题</li>
+            <li>HBase作业：21题</li>
+            <li><strong>总计：94题</strong></li>
+        </ul>
+
+        <h2>🔄 更新题目</h2>
+        <p>如果需要修改或添加题目：</p>
+        <ol>
+            <li>修改Word文档中的题目</li>
+            <li>运行提取脚本：<code>python extract_questions.py</code></li>
+            <li>将新生成的 <code>questions.json</code> 上传到GitHub</li>
+            <li>等待几分钟，网站自动更新</li>
+        </ol>
+
+        <h2>❓ 常见问题</h2>
+        
+        <h3>Q: 为什么访问链接显示404？</h3>
+        <p>A: GitHub Pages需要1-5分钟部署时间，请耐心等待。</p>
+
+        <h3>Q: 页面显示但没有题目？</h3>
+        <p>A: 确保 <code>questions.json</code> 文件已经上传到GitHub。</p>
+
+        <h3>Q: 如何在本地测试？</h3>
+        <p>A: 运行 <code>python -m http.server 8000</code>，然后访问 <code>http://localhost:8000</code></p>
+
+        <h3>Q: 可以修改样式吗？</h3>
+        <p>A: 可以！编辑 <code>styles.css</code> 文件，修改颜色、字体等样式。</p>
+
+        <div class="highlight">
+            <strong>💡 提示：</strong>建议使用Chrome或Edge浏览器获得最佳体验！
+        </div>
+
+        <h2>📚 相关文档</h2>
+        <ul>
+            <li><code>README.md</code> - 项目说明文档</li>
+            <li><code>DEPLOY.md</code> - 详细部署指南</li>
+            <li><code>PROJECT_SUMMARY.md</code> - 项目完成总结</li>
+        </ul>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="index.html" class="btn">🚀 开始测试</a>
+        </div>
+
+        <p style="text-align: center; color: #999; margin-top: 2rem;">
+            Created with ❤️ for 大数据学习
+        </p>
+    </div>
+</body>
+</html>
+

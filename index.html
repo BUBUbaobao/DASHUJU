@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大数据知识测试系统</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-pattern"></div>
+    
+    <div class="container">
+        <!-- 欢迎页面 -->
+        <div id="welcome-screen" class="screen active">
+            <div class="welcome-content">
+                <h1 class="main-title">
+                    <span class="title-line">大数据</span>
+                    <span class="title-line">知识测试</span>
+                </h1>
+                <p class="subtitle">测试你的大数据技术掌握程度</p>
+                
+                <div class="category-grid">
+                    <div class="category-card" data-category="大数据计算作业">
+                        <div class="category-icon">💻</div>
+                        <h3>大数据计算</h3>
+                        <p class="question-count">加载中...</p>
+                    </div>
+                    <div class="category-card" data-category="大数据知识点测试题">
+                        <div class="category-icon">📚</div>
+                        <h3>知识点测试</h3>
+                        <p class="question-count">加载中...</p>
+                    </div>
+                    <div class="category-card" data-category="大数据存储基础作业">
+                        <div class="category-icon">💾</div>
+                        <h3>存储基础</h3>
+                        <p class="question-count">加载中...</p>
+                    </div>
+                    <div class="category-card" data-category="NoSQL作业">
+                        <div class="category-icon">🗄️</div>
+                        <h3>NoSQL</h3>
+                        <p class="question-count">加载中...</p>
+                    </div>
+                    <div class="category-card" data-category="多维数据分析作业">
+                        <div class="category-icon">📊</div>
+                        <h3>多维数据分析</h3>
+                        <p class="question-count">加载中...</p>
+                    </div>
+                    <div class="category-card" data-category="HBase作业">
+                        <div class="category-icon">🔷</div>
+                        <h3>HBase</h3>
+                        <p class="question-count">加载中...</p>
+                    </div>
+                </div>
+                
+                <button id="start-all-btn" class="btn btn-primary">开始全部测试</button>
+            </div>
+        </div>
+
+        <!-- 测试页面 -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-info">
+                    <span id="current-category" class="category-badge"></span>
+                    <span id="question-counter" class="counter">1 / 10</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <button id="quiz-back-home-btn" class="back-home-btn">🏠 返回首页</button>
+            </div>
+
+            <div class="quiz-content">
+                <div class="question-card">
+                    <h2 id="question-text" class="question-text"></h2>
+                    <div id="options-container" class="options-container"></div>
+                </div>
+
+                <div class="quiz-actions">
+                    <button id="prev-btn" class="btn btn-secondary" disabled>上一题</button>
+                    <button id="next-btn" class="btn btn-primary">下一题</button>
+                    <button id="submit-btn" class="btn btn-primary" style="display: none;">提交答案</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 结果页面 -->
+        <div id="result-screen" class="screen">
+            <div class="result-content">
+                <div class="result-header">
+                    <h1 class="result-title">测试完成！</h1>
+                    <div class="score-circle">
+                        <svg viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="90" class="score-bg"></circle>
+                            <circle id="score-progress" cx="100" cy="100" r="90" class="score-fill"></circle>
+                        </svg>
+                        <div class="score-text">
+                            <span id="score-number">0</span>
+                            <span class="score-label">分</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-stats">
+                    <div class="stat-item">
+                        <div class="stat-value" id="correct-count">0</div>
+                        <div class="stat-label">答对</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="wrong-count">0</div>
+                        <div class="stat-label">答错</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="accuracy-rate">0%</div>
+                        <div class="stat-label">正确率</div>
+                    </div>
+                </div>
+
+                <div id="wrong-questions" class="wrong-questions"></div>
+
+                <div class="result-actions">
+                    <button id="retry-btn" class="btn btn-primary">重新测试</button>
+                    <button id="back-home-btn" class="btn btn-secondary">返回首页</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2074 @@
+{
+  "大数据计算作业": [
+    {
+      "question": "下列关于Map和Reduce函数的描述,哪个是错误的?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Map将小数据集进一步解析成一批 对,输入Map函数中进行处理"
+        },
+        {
+          "label": "B",
+          "text": "Map每一个输入的 会输出一批"
+        },
+        {
+          "label": "C",
+          "text": "Reduce的输入为 ，其中List(v 2 )表示是一批属于不同k 2 的value"
+        },
+        {
+          "label": "D",
+          "text": "Reduce的输入为 ，其中List(v 2 )表示是一批属于同一k 2 的value"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "下列对于MapReduce的Shuffle过程的说法中,正确的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Map端的Shuffle过程中,每个Map分配一个缓存,默认为200MB"
+        },
+        {
+          "label": "B",
+          "text": "Map端的Shuffle过程中,<”a”,1>和<”a”,1>合并(Combine)为<”a”,<1,1>>"
+        },
+        {
+          "label": "C",
+          "text": "Map端的Shuffle过程中,<”a”,1>和<”a”,1>归并(Merge)为<”a”,2>"
+        },
+        {
+          "label": "D",
+          "text": "Reduce端的Shuffle过程中,当数据很少时,不需要溢写到磁盘,直接在缓存中合并"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "关于MapReduce1.0的体系结构的描述,下列说法错误的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Task 分为Map Task 和Reduce Task 两种,分别由JobTracker和TaskTracker 启动"
+        },
+        {
+          "label": "B",
+          "text": "slot 分为Map slot 和Reduce slot 两种,分别供MapTask 和Reduce Task 使用"
+        },
+        {
+          "label": "C",
+          "text": "TaskTracker 使用“slot”等量划分本节点上的资源量(CPU、内存等)"
+        },
+        {
+          "label": "D",
+          "text": "TaskTracker 会周期性接收JobTracker 发送过来的命令并执行相应的操作(如启动新任务、杀死任务等)"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列说法错误的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hadoop MapReduce是Google MapReduce的开源实现"
+        },
+        {
+          "label": "B",
+          "text": "MapReduce采用主从架构"
+        },
+        {
+          "label": "C",
+          "text": "MapReduce主要用于批处理、实时、计算密集型应用"
+        },
+        {
+          "label": "D",
+          "text": "MapReduce采用“ 分而治之”策略"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "下面哪个选项不属于Hadoop1.0 的问题?",
+      "options": [
+        {
+          "label": "A",
+          "text": "单一名称节点,存在单点失效问题"
+        },
+        {
+          "label": "B",
+          "text": "单一命名空间,无法实现资源隔离"
+        },
+        {
+          "label": "C",
+          "text": "资源管理效率低"
+        },
+        {
+          "label": "D",
+          "text": "很难上手"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "下列哪项是Hadoop生态系统中Spark的功能?",
+      "options": [
+        {
+          "label": "A",
+          "text": "处理大规模数据的脚本语言"
+        },
+        {
+          "label": "B",
+          "text": "工作流和协作服务引擎,协调Hadoop上运行的不同任务"
+        },
+        {
+          "label": "D",
+          "text": "基于内存的分布式并行编程框架,具有较高的实时性,并且较好支持迭代计算"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "在Hadoop生态系统中,Kafka主要解决Hadoop 中存在哪些的问题?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hadoop生态系统中各个组件和其他产品之间缺乏统一的、高效的数据交换中介"
+        },
+        {
+          "label": "B",
+          "text": "不同的MapReduce任务之间存在重复操作,降低了效率"
+        },
+        {
+          "label": "C",
+          "text": "延迟高,而且不适合执行迭代计算"
+        },
+        {
+          "label": "D",
+          "text": "抽象层次低,需要手工编写大量代码"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "关于HDFS Federation 的设计的描述,哪个是错误的?",
+      "options": [
+        {
+          "label": "A",
+          "text": "属于不同命名空间的块可以构成同一个“块池”"
+        },
+        {
+          "label": "B",
+          "text": "HDFS Federation中,所有名称节点会共享底层的数据节点存储资源,数据节点向所有名称节点汇报"
+        },
+        {
+          "label": "C",
+          "text": "设计了多个相互独立的名称节点"
+        },
+        {
+          "label": "D",
+          "text": "HDFS的命名服务能够水平扩展"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列关于MapReduce的体系结构的描述,说法正确的有?",
+      "options": [
+        {
+          "label": "A",
+          "text": "用户编写的MapReduce程序通过Client提交到JobTracker端"
+        },
+        {
+          "label": "C",
+          "text": "TaskTracker监控所有TaskTracker与Job的健康状况"
+        },
+        {
+          "label": "D",
+          "text": "TaskTracker 使用“slot”等量划分本节点上的资源量(CPU、内存等)"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "MapReduce执行的全过程包括以下哪几个主要阶段?",
+      "options": [
+        {
+          "label": "A",
+          "text": "从分布式文件系统读入数据"
+        },
+        {
+          "label": "B",
+          "text": "执行Map任务输出中间结果"
+        },
+        {
+          "label": "C",
+          "text": "通过 Shuffle阶段把中间结果分区排序整理后发送给Reduce任务"
+        },
+        {
+          "label": "D",
+          "text": "执行Reduce任务得到最终结果并写入分布式文件系统"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列说法正确的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "MapReduce体系结构主要由四个部分组成,分别是:Client、JobTracker、TaskTracker以及Task"
+        },
+        {
+          "label": "B",
+          "text": "Task 分为Map Task 和Reduce Task 两种,均由TaskTracker 启动"
+        },
+        {
+          "label": "C",
+          "text": "在MapReduce工作流程中,所有的数据交换都是通过MapReduce框架自身去实现的"
+        },
+        {
+          "label": "D",
+          "text": "在MapReduce工作流程中,用户不能显式地从一台机器向另一台机器发送消息"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "MapReduce相较于传统的并行计算框架有什么优势?",
+      "options": [
+        {
+          "label": "A",
+          "text": "非共享式,容错性好"
+        },
+        {
+          "label": "B",
+          "text": "普通PC机,便宜,扩展性好"
+        },
+        {
+          "label": "C",
+          "text": "编程简单,只要告诉MapReduce做什么即可"
+        },
+        {
+          "label": "D",
+          "text": "批处理、非实时、数据密集型"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列选项中,哪些属于Hadoop1.0的核心组件的不足之处?",
+      "options": [
+        {
+          "label": "A",
+          "text": "实时性差(适合批处理,不支持实时交互式)"
+        },
+        {
+          "label": "B",
+          "text": "资源浪费(Map和Reduce分两阶段执行)"
+        },
+        {
+          "label": "C",
+          "text": "执行迭代操作效率低"
+        },
+        {
+          "label": "D",
+          "text": "难以看到程序整体逻辑"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Hadoop的优化与发展主要体现在哪几个方面?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hadoop自身核心组件MapReduce的架构设计改进"
+        },
+        {
+          "label": "B",
+          "text": "Hadoop自身核心组件HDFS的架构设计改进"
+        },
+        {
+          "label": "C",
+          "text": "Hadoop生态系统其它组件的不断丰富"
+        },
+        {
+          "label": "D",
+          "text": "Hadoop生态系统减少不必要的组件,整合系统"
+        }
+      ],
+      "answer": "A"
+    }
+  ],
+  "大数据知识点测试题": [
+    {
+      "question": "第三次信息化浪潮的标志是哪些技术的兴起?",
+      "options": [
+        {
+          "label": "A",
+          "text": "个人计算机"
+        },
+        {
+          "label": "B",
+          "text": "物联网"
+        },
+        {
+          "label": "C",
+          "text": "云计算"
+        },
+        {
+          "label": "D",
+          "text": "大数据"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "大数据具有哪些特点?",
+      "options": [
+        {
+          "label": "A",
+          "text": "数据的“大量化”"
+        },
+        {
+          "label": "B",
+          "text": "数据的“快速化”"
+        },
+        {
+          "label": "C",
+          "text": "数据的“多样化”"
+        },
+        {
+          "label": "D",
+          "text": "数据的“价值密度高”"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "大数据的两个核心技术是什么?",
+      "options": [
+        {
+          "label": "A",
+          "text": "分布式存储"
+        },
+        {
+          "label": "B",
+          "text": "分布式应用"
+        },
+        {
+          "label": "C",
+          "text": "分布式处理"
+        },
+        {
+          "label": "D",
+          "text": "集中式存储"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "数据产生方式大致经历了三个阶段，包括：",
+      "options": [
+        {
+          "label": "A",
+          "text": "用户原创内容阶段"
+        },
+        {
+          "label": "B",
+          "text": "移动互联网数据阶段"
+        },
+        {
+          "label": "C",
+          "text": "运营式系统阶段"
+        },
+        {
+          "label": "D",
+          "text": "感知式系统阶段"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "以下哪些组件是Hadoop的生态系统的组件?",
+      "options": [
+        {
+          "label": "A",
+          "text": "MapReduce"
+        },
+        {
+          "label": "B",
+          "text": "Oracle"
+        },
+        {
+          "label": "C",
+          "text": "HDFS"
+        },
+        {
+          "label": "D",
+          "text": "HBase"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "大数据的两个核心技术是什么?",
+      "options": [
+        {
+          "label": "A",
+          "text": "分布式存储"
+        },
+        {
+          "label": "B",
+          "text": "分布式应用"
+        },
+        {
+          "label": "C",
+          "text": "分布式处理"
+        },
+        {
+          "label": "D",
+          "text": "集中式存储"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列关于Hadoop的描述，哪些是正确的?",
+      "options": [
+        {
+          "label": "A",
+          "text": "为用户提供了系统底层细节透明的分布式基础架构"
+        },
+        {
+          "label": "B",
+          "text": "具有很好的跨平台特性"
+        },
+        {
+          "label": "C",
+          "text": "可以部署在廉价的计算机集群中"
+        },
+        {
+          "label": "D",
+          "text": "曾经被公认为行业大数据标准开源软件"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列哪一项不属于Hadoop的特性?",
+      "options": [
+        {
+          "label": "A",
+          "text": "较低可扩展性"
+        },
+        {
+          "label": "B",
+          "text": "只支持java语言"
+        },
+        {
+          "label": "C",
+          "text": "成本低"
+        },
+        {
+          "label": "D",
+          "text": "运行在Linux平台上"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "以下哪个不是大数据时代新兴的技术：",
+      "options": [
+        {
+          "label": "A",
+          "text": "MySQL"
+        },
+        {
+          "label": "B",
+          "text": "Spark"
+        },
+        {
+          "label": "C",
+          "text": "Hadoop"
+        },
+        {
+          "label": "D",
+          "text": "HBase"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "当前大数据技术的基础是由哪家公司首先提出的？",
+      "options": [
+        {
+          "label": "A",
+          "text": "微软"
+        },
+        {
+          "label": "B",
+          "text": "百度"
+        },
+        {
+          "label": "C",
+          "text": "谷歌"
+        },
+        {
+          "label": "D",
+          "text": "阿里巴巴"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "1024PB等价于：",
+      "options": [
+        {
+          "label": "A",
+          "text": "1EB"
+        },
+        {
+          "label": "B",
+          "text": "1ZB"
+        },
+        {
+          "label": "C",
+          "text": "1YB"
+        },
+        {
+          "label": "D",
+          "text": "1NB"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "以下属于流式计算的产品是：",
+      "options": [
+        {
+          "label": "A",
+          "text": "Storm"
+        },
+        {
+          "label": "B",
+          "text": "Hive"
+        },
+        {
+          "label": "C",
+          "text": "HDFS"
+        },
+        {
+          "label": "D",
+          "text": "Impala"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "物联网的发展最终导致了人类社会数据量的第三次跃升，使得数据产生方式进入了：",
+      "options": [
+        {
+          "label": "A",
+          "text": "手工创建阶段"
+        },
+        {
+          "label": "B",
+          "text": "运营式系统阶段"
+        },
+        {
+          "label": "C",
+          "text": "用户原创内容阶段"
+        },
+        {
+          "label": "D",
+          "text": "感知式系统阶段"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "以下关于大数据、云计算和物联网的区别，描述错误的是：",
+      "options": [
+        {
+          "label": "A",
+          "text": "大数据侧重于对海量数据的存储、处理与分析，从海量数据中发现价值，服务于生产和生活"
+        },
+        {
+          "label": "B",
+          "text": "云计算本质上旨在整合和优化各种IT资源并通过网络以服务的方式，廉价地提供给用户"
+        },
+        {
+          "label": "C",
+          "text": "云计算旨在从海量数据中发现价值，服务于生产和生活"
+        },
+        {
+          "label": "D",
+          "text": "物联网的发展目标是实现物物相连，应用创新是物联网发展的核心"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "在大数据的计算模式中，流计算解决的是什么问题？",
+      "options": [
+        {
+          "label": "A",
+          "text": "针对大规模数据的批量处理"
+        },
+        {
+          "label": "B",
+          "text": "针对大规模图结构数据的处理"
+        },
+        {
+          "label": "C",
+          "text": "大规模数据的存储管理和查询分析"
+        },
+        {
+          "label": "D",
+          "text": "针对流数据的实时计算"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "基于内存的分布式计算框架可用于解决Hadoop延迟高不支持迭代计算的问题；",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tez"
+        },
+        {
+          "label": "B",
+          "text": "Spark"
+        },
+        {
+          "label": "C",
+          "text": "Oozie"
+        },
+        {
+          "label": "D",
+          "text": "Kafka"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "工作流和协作服务引擎协调Hadoop上运行的不同任务；",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tez"
+        },
+        {
+          "label": "B",
+          "text": "Spark"
+        },
+        {
+          "label": "C",
+          "text": "Oozie"
+        },
+        {
+          "label": "D",
+          "text": "Kafka"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "下列哪个不属于Hadoop的特性？",
+      "options": [
+        {
+          "label": "A",
+          "text": "成本高"
+        },
+        {
+          "label": "B",
+          "text": "高可靠性"
+        },
+        {
+          "label": "C",
+          "text": "高容错性"
+        },
+        {
+          "label": "D",
+          "text": "运行在Linux平台上"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Hadoop框架中最核心的设计是什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "为海量数据提供存储的HDFS和对数据进行计算的MapReduce"
+        },
+        {
+          "label": "B",
+          "text": "提供整个HDFS文件系统的NameSpace(命名空间)管理、块管理等所有服务"
+        },
+        {
+          "label": "C",
+          "text": "Hadoop不仅可以运行在企业内部的集群中，也可以运行在云计算环境中"
+        },
+        {
+          "label": "D",
+          "text": "Hadoop被视为事实上的大数据处理标准"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Hadoop最初是由谁创建的？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lucene"
+        },
+        {
+          "label": "B",
+          "text": "Doug Cutting"
+        },
+        {
+          "label": "C",
+          "text": "Apache"
+        },
+        {
+          "label": "D",
+          "text": "MapReduce"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "在Hadoop项目结构中，MapReduce指的是什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "分布式并行编程模型"
+        },
+        {
+          "label": "B",
+          "text": "流计算框架"
+        },
+        {
+          "label": "C",
+          "text": "Hadoop上的工作流管理系统"
+        },
+        {
+          "label": "D",
+          "text": "提供分布式协调一致性服务"
+        }
+      ],
+      "answer": "A"
+    }
+  ],
+  "大数据存储基础作业": [
+    {
+      "question": "分布式文件系统指的是什么?",
+      "options": [
+        {
+          "label": "A",
+          "text": "把文件分布存储到多个计算机节点上,成千上万的计算机节点构成计算机集群"
+        },
+        {
+          "label": "B",
+          "text": "用于在Hadoop与传统数据库之间进行数据传递"
+        },
+        {
+          "label": "C",
+          "text": "一个高可用的,高可靠的,分布式的海量日志采集、聚合和传输的系统"
+        },
+        {
+          "label": "D",
+          "text": "一种高吞吐量的分布式发布订阅消息系统,可以处理消费者规模的网站中的所有动作流数据"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "在HDFS中,默认一个块多大?",
+      "options": [
+        {
+          "label": "A",
+          "text": "64MB"
+        },
+        {
+          "label": "B",
+          "text": "32KB"
+        },
+        {
+          "label": "C",
+          "text": "128KB"
+        },
+        {
+          "label": "D",
+          "text": "16KB"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列哪一项不属于HDFS采用抽象的块概念带来的好处?",
+      "options": [
+        {
+          "label": "A",
+          "text": "简化系统设计"
+        },
+        {
+          "label": "B",
+          "text": "支持大规模文件存储"
+        },
+        {
+          "label": "C",
+          "text": "强大的跨平台兼容性"
+        },
+        {
+          "label": "D",
+          "text": "适合数据备份"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "在Hadoop项目结构中,HDFS指的是什么?",
+      "options": [
+        {
+          "label": "A",
+          "text": "分布式文件系统"
+        },
+        {
+          "label": "B",
+          "text": "流数据读写"
+        },
+        {
+          "label": "C",
+          "text": "资源管理和调度器"
+        },
+        {
+          "label": "D",
+          "text": "Hadoop上的数据仓库"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列关于HDFS的描述,哪个不正确?",
+      "options": [
+        {
+          "label": "A",
+          "text": "HDFS还采用了相应的数据存放、数据读取和数据复制策略,来提升系统整体读写响应性能"
+        },
+        {
+          "label": "B",
+          "text": "HDFS采用了主从(Master/Slave)结构模型"
+        },
+        {
+          "label": "C",
+          "text": "HDFS采用了冗余数据存储,增强了数据可靠性"
+        },
+        {
+          "label": "D",
+          "text": "HDFS采用块的概念,使得系统的设计变得更加复杂"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "在HDFS中，名称节点负责管理分布式文件系统的命名空间。以下关于HDFS名称节点的描述，错误的是( )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "第二名称节点用来保存名称节点中对HDFS 元数据信息的备份"
+        },
+        {
+          "label": "B",
+          "text": "名称节点中的FsImage文件用于维护文件系统树以及所有文件和文件夹的元数据"
+        },
+        {
+          "label": "C",
+          "text": "名称节点中的EditLog中记录了所有针对文件的创建、删除、重命名等操作日志"
+        },
+        {
+          "label": "D",
+          "text": "名称节点中的FsImage文件记录了文件包含哪些块以及每个块存储在哪个数据节点"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "HDFS采用多副本方式对数据进行冗余存储，这种方式的优点不包括( )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "加快数据传输速度"
+        },
+        {
+          "label": "B",
+          "text": "加快跨表查询速度"
+        },
+        {
+          "label": "C",
+          "text": "保证数据可靠性"
+        },
+        {
+          "label": "D",
+          "text": "提高数据可用性"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "下面对FsImage的描述，哪个是错误的?",
+      "options": [
+        {
+          "label": "A",
+          "text": "FsImage文件没有记录每个块存储在哪个数据节点"
+        },
+        {
+          "label": "B",
+          "text": "FsImage文件包含文件系统中所有目录和文件inode的序列化形式"
+        },
+        {
+          "label": "C",
+          "text": "FsImage用于维护文件系统树以及文件树中所有的文件和文件夹的元数据"
+        },
+        {
+          "label": "D",
+          "text": "FsImage文件记录了每个块具体被存储在哪个数据节点"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "在HDFS中，NameNode的主要功能是什么?",
+      "options": [
+        {
+          "label": "A",
+          "text": "维护了block id 到datanode本地文件的映射关系"
+        },
+        {
+          "label": "B",
+          "text": "存储文件内容"
+        },
+        {
+          "label": "C",
+          "text": "文件内存保存在磁盘中"
+        },
+        {
+          "label": "D",
+          "text": "存储元数据"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "HDFS具有较高的容错性,设计了哪些相应的机制检测数据错误和进行自动恢复?",
+      "options": [
+        {
+          "label": "A",
+          "text": "数据源太大"
+        },
+        {
+          "label": "B",
+          "text": "数据节点出错"
+        },
+        {
+          "label": "C",
+          "text": "数据出错"
+        },
+        {
+          "label": "D",
+          "text": "名称节点出错"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "HDFS数据块多副本存储具备以下哪些优点?",
+      "options": [
+        {
+          "label": "A",
+          "text": "加快数据传输速度"
+        },
+        {
+          "label": "B",
+          "text": "实现负载均衡"
+        },
+        {
+          "label": "C",
+          "text": "保证数据可靠性"
+        },
+        {
+          "label": "D",
+          "text": "适合多平台上运行"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "关于不同类型节点功能描述正确的是：",
+      "options": [
+        {
+          "label": "A",
+          "text": "名称节点负责管理文件系统的命名空间及客户端对文件的访问"
+        },
+        {
+          "label": "B",
+          "text": "数据节点是文件系统中真正存储数据的地方"
+        },
+        {
+          "label": "C",
+          "text": "名称节点负责处理文件系统客户端的读写请求"
+        },
+        {
+          "label": "D",
+          "text": "每个数据节点会周期性地向第二名称节点发送心跳信息"
+        }
+      ],
+      "answer": "A"
+    }
+  ],
+  "NoSQL作业": [
+    {
+      "question": "下列关于NoSQL数据库和关系型数据库的比较,不正确的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "NoSQL数据库缺乏统一的查询语言,而关系型数据库有标准化查询语言"
+        },
+        {
+          "label": "B",
+          "text": "NoSQL数据库具有弱一致性,关系型数据库具有强一致性"
+        },
+        {
+          "label": "C",
+          "text": "NoSQL数据库的可扩展性比传统的关系型数据库更好"
+        },
+        {
+          "label": "D",
+          "text": "NoSQL数据库很容易实现数据完整性,关系型数据库很难实现数据完整性"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "以下对各类数据库的理解错误的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "键值数据库的键和值都可以是任意类型的数据,比如整型和字符型等"
+        },
+        {
+          "label": "B",
+          "text": "HBase数据库是列族数据库,可扩展性强,支持事务一致性"
+        },
+        {
+          "label": "C",
+          "text": "文档数据库旨在将半结构化数据存储为文档，通常用XML、JSON等文档格式来封装和编码数据。"
+        },
+        {
+          "label": "D",
+          "text": "图数据库应用图形理论存储实体之间的关系信息，包括顶点以及连接顶点的边"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "下列数据库属于文档数据库的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "MySQL"
+        },
+        {
+          "label": "B",
+          "text": "HBase"
+        },
+        {
+          "label": "C",
+          "text": "Redis"
+        },
+        {
+          "label": "D",
+          "text": "MongoDB"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "NoSQL数据库的三大理论基石不包括",
+      "options": [
+        {
+          "label": "A",
+          "text": "BASE"
+        },
+        {
+          "label": "B",
+          "text": "CAP"
+        },
+        {
+          "label": "C",
+          "text": "ACID"
+        },
+        {
+          "label": "D",
+          "text": "最终一致性"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "关系数据库已经无法满足Web2.0的需求。下列说法中不正确的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "无法满足海量数据的管理需求"
+        },
+        {
+          "label": "B",
+          "text": "无法满足数据高并发的需求"
+        },
+        {
+          "label": "C",
+          "text": "无法满足高可扩展性和高可用性的需求"
+        },
+        {
+          "label": "D",
+          "text": "无法满足数据复杂查询的需求"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "关于关系数据库和NoSQL数据库的应用上，下列说法不正确的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "关系数据库应用场景:电信、银行等领域的关键业务系统，需要保证强事务一致性"
+        },
+        {
+          "label": "B",
+          "text": "NoSQL数据库应用场景:互联网企业、传统企业的非关键业务"
+        },
+        {
+          "label": "C",
+          "text": "亚马逊公司采用键值数据库存储“购物篮”这种临时性数据"
+        },
+        {
+          "label": "D",
+          "text": "亚马逊公司采用MongoDB的文档数据库存储当前的产品和订单信息"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "关于关系数据库与NoSQL数据库的总结中，以下描述错误的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "关系数据库数据模型过于死板、无法较好支持Web2.0应用"
+        },
+        {
+          "label": "B",
+          "text": "关系数据库有严格的标准，借助索引机制可以实现高效的查询"
+        },
+        {
+          "label": "C",
+          "text": "NoSQL数据库数据模型灵活，具有强大的横向扩展能力"
+        },
+        {
+          "label": "D",
+          "text": "NoSQL数据库可扩展性强，复杂查询性能很高"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "关系数据库已经无法满足Web2.0的需求。以下不是这种现象的表现的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "无法满足海量数据的管理需求"
+        },
+        {
+          "label": "B",
+          "text": "无法满足数据高并发的需求"
+        },
+        {
+          "label": "C",
+          "text": "无法满足高可扩展性和高可用性的需求"
+        },
+        {
+          "label": "D",
+          "text": "无法满足海量数据跨表查询的需求"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "以下哪一个非关系型数据库成为了理想的缓冲层解决方案?",
+      "options": [
+        {
+          "label": "A",
+          "text": "键值数据库"
+        },
+        {
+          "label": "B",
+          "text": "列族数据库"
+        },
+        {
+          "label": "C",
+          "text": "文档数据库"
+        },
+        {
+          "label": "D",
+          "text": "图数据库"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "MongoDB是一种( )数据库。",
+      "options": [
+        {
+          "label": "A",
+          "text": "关系"
+        },
+        {
+          "label": "B",
+          "text": "列族"
+        },
+        {
+          "label": "C",
+          "text": "图"
+        },
+        {
+          "label": "D",
+          "text": "文档"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "下列关于NoQL数据库和关系型数据库的比较，错误的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NoSQL的含义是“No SQL”"
+        },
+        {
+          "label": "B",
+          "text": "关系数据库在任何时候都以保证数据一致性为优先目标，其次才是优化系统性能"
+        },
+        {
+          "label": "C",
+          "text": "NoSQL数据库具有弱一致性，关系型数据库具有强一致性"
+        },
+        {
+          "label": "D",
+          "text": "NoSQL有较好的横向扩展能力"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "以下对各类数据库的理解错误的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "文档数据库的数据是松散的，XML和JSON 文档等都可以作为数据存储在文档数据库中"
+        },
+        {
+          "label": "B",
+          "text": "图数据库灵活性高，支持复杂的图算法，可用于构建复杂的关系图谱"
+        },
+        {
+          "label": "C",
+          "text": "键值数据库的键是一个字符串对象，值可以是任意类型的数据，比如整型和字符型等"
+        },
+        {
+          "label": "D",
+          "text": "HBase数据库是列族数据库，可扩展性强，支持事务一致性"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "关于NoSQL数据库和关系数据库，下列说法不正确的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "NoSQL数据库的可扩展性比传统的关系型数据库更好"
+        },
+        {
+          "label": "B",
+          "text": "NoSQL数据库和关系数据库各有优缺点，但随着NoSQL的发展，终将取代关系数据库"
+        },
+        {
+          "label": "C",
+          "text": "关系数据库有关系代数理论作为基础，NoSQL数据库没有统一的理论基础"
+        },
+        {
+          "label": "D",
+          "text": "关系数据库需要定义数据库模式，严格遵守数据定义和相关约束条，NoSQL数据库不存在数据库模式，可以自由灵活定义并存储各种不同类型的数据"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "关系数据库已经无法满足Web2.0的需求，不包括?",
+      "options": [
+        {
+          "label": "A",
+          "text": "无法满足海量数据的管理需求"
+        },
+        {
+          "label": "B",
+          "text": "无法满足数据高并发的需求"
+        },
+        {
+          "label": "C",
+          "text": "无法满足高可扩展性和高可用性的需求"
+        },
+        {
+          "label": "D",
+          "text": "无法满足强一致性的需求"
+        }
+      ],
+      "answer": "D"
+    }
+  ],
+  "多维数据分析作业": [
+    {
+      "question": "下面关于Hive的描述正确的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hive是一个基于Hadoop的数据仓库工具，可以用于对存储在Hadoop文件中的数据集进行数据整理、特殊查询和分析处理"
+        },
+        {
+          "label": "B",
+          "text": "Hive的学习门槛比较低，因为它提供了类似于关系数据库SQL语言的查询语言——HiveQL"
+        },
+        {
+          "label": "C",
+          "text": "当采用MapReduce作为执行引擎时，Hive可以通过HiveQL语句快速实现简单的MapReduce统计，Hive自身可以将HiveQL语句快速转换成MapReduce任务进行运行"
+        },
+        {
+          "label": "D",
+          "text": "Hive在某种程度上可以看作是用户编程接口，其本身并不存储和处理数据"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列说法正确的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "数据仓库Hive不需要借助于HDFS就可以完成数据的存储"
+        },
+        {
+          "label": "B",
+          "text": "Impala和Hive、HDFS、HBase等工具可以统一部署在一个Hadoop平台上"
+        },
+        {
+          "label": "C",
+          "text": "Hive本身不存储和处理数据，依赖HDFS存储数据，依赖MapReduce处理数据"
+        },
+        {
+          "label": "D",
+          "text": "HiveQL语法与传统的SQL语法很相似"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Hadoop生态系统中Hive与其他部分的关系的描述正确的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "HDFS作为高可靠的底层存储，用来存储Hive的海量数据"
+        },
+        {
+          "label": "B",
+          "text": "MapReduce对这些海量数据进行批处理，实现Hive的高性能计算"
+        },
+        {
+          "label": "C",
+          "text": "当采用MapRedue作为Hive的执行引擎时，用HiveQL语句编写的处理逻辑，最终都要转化为MapReduce任务来运行"
+        },
+        {
+          "label": "D",
+          "text": "HBase与Hive的功能是互补的，它实现了Hive不能提供的功能"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "关于Hive与传统关系数据库的对比分析，下面描述正确的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "在数据存储方面，Hive一般依赖于分布式文件系统HDFS，而传统数据库则依赖于本地文件系统"
+        },
+        {
+          "label": "B",
+          "text": "在索引方面，传统的关系数据库可以针对多个列构建复杂的索引，大幅度提升数据查询性能，而Hive不像传统的关系型数据库那样有键的概念，它只能提供有限的索引功能"
+        },
+        {
+          "label": "C",
+          "text": "在分区方面，传统的数据库提供分区功能来改善大型表以及具有各种访问模式的表的可伸缩性、可管理性，以及提高数据库效率；Hive不支持分区功能"
+        },
+        {
+          "label": "D",
+          "text": "在执行引擎方面，传统的关系数据库依赖自身的执行引擎，而Hive则依赖于MapReduce、Tez和Spark等执行引擎"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "当采用MapReduce作为Hive的执行引擎时，下面描述正确的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "当用户向Hive输入一段命令或查询（即HiveQL语句）时，Hive需要与Hadoop交互工作来完成该操作"
+        },
+        {
+          "label": "B",
+          "text": "命令或查询首先进入到驱动模块，由驱动模块中的编译器进行解析编译，并由优化器对该操作进行优化计算，然后交给执行器去执行"
+        },
+        {
+          "label": "C",
+          "text": "执行器通常的任务是启动一个或多个MapReduce任务，有时也不需要启动MapReduce任务"
+        },
+        {
+          "label": "D",
+          "text": "执行器通常的任务一定会包含Map和Reduce操作"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "以下哪个不是数据仓库的特性",
+      "options": [
+        {
+          "label": "A",
+          "text": "面向主题的"
+        },
+        {
+          "label": "B",
+          "text": "集成的"
+        },
+        {
+          "label": "C",
+          "text": "动态变化的"
+        },
+        {
+          "label": "D",
+          "text": "反映历史变化的"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "下面关于Hive的描述错误的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase与Hive的功能是互补的，它实现了Hive不能提供的功能"
+        },
+        {
+          "label": "B",
+          "text": "当采用MapReduce作为执行引擎时，用HiveQL语句编写的处理逻辑，最终都要转化为MapReduce任务来运行"
+        },
+        {
+          "label": "C",
+          "text": "Hive一般用于处理静态数据，主要是BI报表数据"
+        },
+        {
+          "label": "D",
+          "text": "Hive主要是用于满足实时数据流的处理需求"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "关于Hive和传统关系数据库的对比分析，下面描述错误的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hive一般依赖于分布式文件系统HDFS，而传统数据库则依赖于本地文件系统"
+        },
+        {
+          "label": "B",
+          "text": "传统的关系数据库可以针对多个列构建复杂的索引，Hive不支持索引"
+        },
+        {
+          "label": "C",
+          "text": "Hive和传统关系数据库都支持分区"
+        },
+        {
+          "label": "D",
+          "text": "传统关系数据库很难实现横向扩展，Hive具有很好的水平扩展性"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "以下哪个不是Hive的用户接口模块",
+      "options": [
+        {
+          "label": "A",
+          "text": "PMI"
+        },
+        {
+          "label": "B",
+          "text": "HWI（Hive Web Interface）"
+        },
+        {
+          "label": "C",
+          "text": "JDBC/ODBC"
+        },
+        {
+          "label": "D",
+          "text": "Thrift Server"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Hive是为了解决哪类问题",
+      "options": [
+        {
+          "label": "A",
+          "text": "海量结构化日志的数据统计"
+        },
+        {
+          "label": "B",
+          "text": "分布式组件调度"
+        },
+        {
+          "label": "C",
+          "text": "分布式系统监控"
+        },
+        {
+          "label": "D",
+          "text": "分布式系统高可用"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下面关于Hive内外表描述错误的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hive内表的元数据和数据都由Hive自己管理"
+        },
+        {
+          "label": "B",
+          "text": "Hive会管理外表的元数据"
+        },
+        {
+          "label": "C",
+          "text": "当Hive内表的元数据发生变化时，内表的改动修改不会同步给元数据"
+        },
+        {
+          "label": "D",
+          "text": "对外部表的表结构和分区进行修改，需要修复"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "下面关于Hive查询通常延迟较高的原因描述错误的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "由于没有索引，需要扫描整个表，因此延迟较高"
+        },
+        {
+          "label": "B",
+          "text": "由于MapReduce 本身具有较高的响应延迟，因此在利用MapReduce 执行Hive查询时，也会有较高的延迟响应"
+        },
+        {
+          "label": "C",
+          "text": "关系型数据库较于Hive底层的文件系统实现，执行延迟较低"
+        },
+        {
+          "label": "D",
+          "text": "无论数据量多少，Hive查询延迟都高于关系型数据库"
+        }
+      ],
+      "answer": "D"
+    }
+  ],
+  "HBase作业": [
+    {
+      "question": "下列对HBase数据模型的描述错误的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase是一个稀疏、多维度、排序的映射表，这张表的索引是行键、列族、列限定符和时间戳"
+        },
+        {
+          "label": "B",
+          "text": "每个HBase表都由若干行组成，每个行由行键（row key）来标识"
+        },
+        {
+          "label": "C",
+          "text": "HBase列族支持动态扩展，可以很轻松地添加一个列族或列"
+        },
+        {
+          "label": "D",
+          "text": "HBase中执行更新操作时，会删除数据旧的版本，并生成一个新的版本"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "HBase三层结构的顺序是",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zookeeper文件，-ROOT-表，.MEATA.表"
+        },
+        {
+          "label": "B",
+          "text": "Zookeeper文件，.MEATA.表，-ROOT-表"
+        },
+        {
+          "label": "C",
+          "text": "MEATA.表，Zookeeper文件，-ROOT-表"
+        },
+        {
+          "label": "D",
+          "text": "-ROOT-表，Zookeeper文件，.MEATA.表"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "以下关于HBASE特点的描述，正确的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase是一个高可靠、高性能、面向行、可伸缩的分布式数据库"
+        },
+        {
+          "label": "B",
+          "text": "HBase是谷歌BigTable的开源实现"
+        },
+        {
+          "label": "C",
+          "text": "HBase可以通过纵向扩展的方式，利用廉价计算机集群处理大规模海量数据"
+        },
+        {
+          "label": "D",
+          "text": "HBase使用谷歌分布式文件系统GFS作为底层数据存储"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "以下关于操作HBASE的叙述，正确的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "启动关闭HBase的顺序是:启动Hadoop—>关闭Hadoop—>启动HBase—>关闭HBase"
+        },
+        {
+          "label": "B",
+          "text": "如设置HBASE_MANAGES_ZK=true，则启动独立的Zookeeper，否则由HBase自己管理Zookeeper"
+        },
+        {
+          "label": "C",
+          "text": "可以用put命令，获得由表名、行、列、时间戳、时间范围和版本号定位的单元格值"
+        },
+        {
+          "label": "D",
+          "text": "在添加数据时，HBase会自动为添加的数据添加一个时间戳"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "以下关于HBASE特点的描述，错误的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase采用关系模型，具有丰富的数据类型和存储方式"
+        },
+        {
+          "label": "B",
+          "text": "HBase将数据存储为未经解释的字符串"
+        },
+        {
+          "label": "C",
+          "text": "HBase执行更新操作时，并不会删除数据旧的版本，而是额外生成一个新的版本"
+        },
+        {
+          "label": "D",
+          "text": "HBase中的数据是基于列模式存储的，每个列族都由几个文件保存，不同列族的文件是分离的"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "存在多种HBase的访问接口，但是通过以下的 __ 不能访问",
+      "options": [
+        {
+          "label": "A",
+          "text": "Native Java API"
+        },
+        {
+          "label": "B",
+          "text": "Pig"
+        },
+        {
+          "label": "C",
+          "text": "Hive"
+        },
+        {
+          "label": "D",
+          "text": "HDFS"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "下列对HBase数据模型的描述错误的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "每个HBase表都由若干行组成，每个行由行键(row key)来标识"
+        },
+        {
+          "label": "B",
+          "text": "HBase是一个稀疏、多维度、排序的映射表，这张表的索引是行键、列族、列限定符和时间戳"
+        },
+        {
+          "label": "C",
+          "text": "HBase中执行更新操作时，会删除数据旧的版本，并生成一个新的版本"
+        },
+        {
+          "label": "D",
+          "text": "HBase列族支持动态扩展，可以很轻松地添加一个列族或列"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "以下关于操作HBASE的叙述，正确的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "启动关闭HBase的顺序是:启动Hadoop—>关闭Hadoop—>启动HBase—>关闭HBase"
+        },
+        {
+          "label": "B",
+          "text": "如设置HBASE_MANAGES_ZK=true，则启动独立的Zookeeper，否则由HBase自己管理Zookeeper"
+        },
+        {
+          "label": "C",
+          "text": "HBase是一个行式分布式数据库，是Hadoop生态系统中的一个组件"
+        },
+        {
+          "label": "D",
+          "text": "HBase多用于存储非结构化和半结构化的松散数据"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "HBase是一种( )数据库。",
+      "options": [
+        {
+          "label": "A",
+          "text": "列式数据库"
+        },
+        {
+          "label": "B",
+          "text": "行式数据库"
+        },
+        {
+          "label": "C",
+          "text": "关系数据库"
+        },
+        {
+          "label": "D",
+          "text": "文档数据库"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "HBase三层结构的顺序是",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zookeeper文件，-ROOT-表，.MEATA.表"
+        },
+        {
+          "label": "B",
+          "text": "MEATA.表，Zookeeper文件，-ROOT-表"
+        },
+        {
+          "label": "C",
+          "text": "Zookeeper文件，.MEATA.表，-ROOT-表"
+        },
+        {
+          "label": "D",
+          "text": "-ROOT-表，Zookeeper文件，.MEATA.表"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列关于HBase与传统的关系型数据库的区别，说法错误的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "关系数据库采用关系模型，具有丰富的数据类型和存储方式;HBase则采用了更加简单的数据模型。"
+        },
+        {
+          "label": "B",
+          "text": "关系数据库中包含了丰富的操作;HBase操作则只有简单的插入、查询、删除、清空等，但HBase支持多表连接。"
+        },
+        {
+          "label": "C",
+          "text": "关系数据库是基于行模式存储的;HBase是基于列存储的。"
+        },
+        {
+          "label": "D",
+          "text": "关系数据库通常可以针对不同列构建复杂的多个索引;HBase只有一个索引——行键。"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "HBase中需要根据某些因素来确定一个单元格，这些因素可以视为一个“四维坐标”，下面哪个不属于“四维坐标”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "行健"
+        },
+        {
+          "label": "B",
+          "text": "列族"
+        },
+        {
+          "label": "C",
+          "text": "关键字"
+        },
+        {
+          "label": "D",
+          "text": "时间戳"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "关于HBase与传统的关系数据库的区别，以下描述正确的是?",
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase有丰富的数据类型"
+        },
+        {
+          "label": "B",
+          "text": "HBase是面向行存储的"
+        },
+        {
+          "label": "C",
+          "text": "HBase可以进行表与表的链接操作"
+        },
+        {
+          "label": "D",
+          "text": "HBase可扩展性高"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "下列关于HBase数据模型的描述，错误的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase采用表来组织数据，表由行和列组成，列划分为若干个列族"
+        },
+        {
+          "label": "B",
+          "text": "每个HBase表都由若干行组成，每个行由行键(row key)来标识"
+        },
+        {
+          "label": "C",
+          "text": "列族里的数据通过列限定符(或列)来定位"
+        },
+        {
+          "label": "D",
+          "text": "每个单元格只能保存一份最新的数据"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "HBase的三层结构中，三层指的不包括哪项?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zookeeper文件"
+        },
+        {
+          "label": "B",
+          "text": "-ROOT-表"
+        },
+        {
+          "label": "C",
+          "text": "META.表"
+        },
+        {
+          "label": "D",
+          "text": "Index表"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "以下关于HBASE特点的描述，正确的是哪项?",
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase是一个高可靠、高性能、面向行、可伸缩的分布式数据库"
+        },
+        {
+          "label": "B",
+          "text": "HBase是谷歌BigTable的开源实现"
+        },
+        {
+          "label": "C",
+          "text": "HBase可以通过纵向扩展的方式，利用廉价计算机集群处理大规模海量数据"
+        },
+        {
+          "label": "D",
+          "text": "HBase使用Linux文件系统作为底层数据存储"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "以下关于HBASE特点的描述，错误的是哪项?",
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase采用关系模型，具有丰富的数据类型和存储方式"
+        },
+        {
+          "label": "B",
+          "text": "HBase将数据存储为未经解释的字符串"
+        },
+        {
+          "label": "C",
+          "text": "HBase执行更新操作时，并不会删除数据旧的版本，而是额外生成一个新的版本"
+        },
+        {
+          "label": "D",
+          "text": "HBase中的数据是基于列模式存储的，每个列族都由几个文件保存，不同列族的文件是分离的"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "关于HBase的描述，错误的是:",
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase是一个开源的、分布式的、版本化的、非关系的数据库，它参考了Google的Bigtable。"
+        },
+        {
+          "label": "B",
+          "text": "HBase™是Hadoop数据库，是一个分布式、可伸缩、大数据存储区。"
+        },
+        {
+          "label": "C",
+          "text": "目标是在商用硬件集群之上托管非常大的表----数十亿行X百万列。"
+        },
+        {
+          "label": "D",
+          "text": "只能用来存储结构化的数据"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "HBase 存储底层数据依靠的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "HDFS"
+        },
+        {
+          "label": "B",
+          "text": "Hadoop"
+        },
+        {
+          "label": "C",
+          "text": "Memory"
+        },
+        {
+          "label": "D",
+          "text": "MapReduce"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "访问HBase表中的行,有哪些方式",
+      "options": [
+        {
+          "label": "A",
+          "text": "通过单个行健访问"
+        },
+        {
+          "label": "B",
+          "text": "通过一个行健的区间来访问"
+        },
+        {
+          "label": "C",
+          "text": "通过某列的值区间"
+        },
+        {
+          "label": "D",
+          "text": "全表扫描"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "下列对HBase的理解正确的是",
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase是一种关系型数据库,现成功应用于互联网服务领域"
+        },
+        {
+          "label": "B",
+          "text": "HBase多用于存储非结构化和半结构化的松散数据"
+        },
+        {
+          "label": "C",
+          "text": "HBase是一个行式分布式数据库,是Hadoop生态系统中的一个组件"
+        },
+        {
+          "label": "D",
+          "text": "HBase是针对谷歌BigTable的开源实现"
+        }
+      ],
+      "answer": "B"
+    }
+  ]
+}

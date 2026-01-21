@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新功能测试 - 大数据知识测试系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+        }
+        .update-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff6b35, #f7b801);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-bottom: 2rem;
+        }
+        .feature {
+            background: #f8f9fa;
+            border-left: 4px solid #ff6b35;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-radius: 5px;
+        }
+        .feature h2 {
+            color: #ff6b35;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        .feature-demo {
+            background: white;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-top: 1rem;
+        }
+        .demo-option {
+            padding: 1rem;
+            margin: 0.5rem 0;
+            border-radius: 10px;
+            border: 2px solid #ddd;
+        }
+        .demo-option.correct {
+            border-color: #00d9a5;
+            background: rgba(0, 217, 165, 0.15);
+        }
+        .demo-option.wrong {
+            border-color: #ff4757;
+            background: rgba(255, 71, 87, 0.15);
+        }
+        .demo-label {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .demo-option.correct .demo-label {
+            background: #00d9a5;
+            color: white;
+        }
+        .demo-option.wrong .demo-label {
+            background: #ff4757;
+            color: white;
+        }
+        .test-steps {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 5px;
+        }
+        .test-steps ol {
+            margin-left: 1.5rem;
+            line-height: 2;
+        }
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, #ff6b35, #f7b801);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin: 1rem 0.5rem 1rem 0;
+            transition: transform 0.3s ease;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background: #6c757d;
+        }
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        .comparison-item {
+            padding: 1rem;
+            border-radius: 10px;
+        }
+        .before {
+            background: #ffe5e5;
+            border: 2px solid #ff4757;
+        }
+        .after {
+            background: #e5ffe5;
+            border: 2px solid #00d9a5;
+        }
+        .comparison h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Consolas', monospace;
+            color: #e83e8c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 新功能上线</h1>
+        <span class="update-badge">v1.1 更新</span>
+
+        <div class="feature">
+            <h2>✅ 功能1：答题后立即显示正确答案</h2>
+            <p><strong>功能说明：</strong>选择答案后，系统立即用颜色标识正确和错误答案。</p>
+            
+            <div class="feature-demo">
+                <p style="margin-bottom: 1rem;"><strong>视觉效果演示：</strong></p>
+                <div class="demo-option correct">
+                    <span class="demo-label">A</span>
+                    <span>这是正确答案（绿色边框 + 绿色标签）</span>
+                </div>
+                <div class="demo-option wrong">
+                    <span class="demo-label">B</span>
+                    <span>这是你选择的错误答案（红色边框 + 红色标签）</span>
+                </div>
+            </div>
+
+            <div class="comparison">
+                <div class="comparison-item before">
+                    <h3>❌ 之前</h3>
+                    <p>需要做完所有题目并提交后，才能在结果页面看到正确答案</p>
+                </div>
+                <div class="comparison-item after">
+                    <h3>✅ 现在</h3>
+                    <p>选择答案后立即显示正确答案，边做边学，加深记忆</p>
+                </div>
+            </div>
+
+            <div class="test-steps">
+                <strong>🧪 测试步骤：</strong>
+                <ol>
+                    <li>点击下方"开始测试"按钮</li>
+                    <li>选择任意一个分类进入测试</li>
+                    <li>点击任意选项</li>
+                    <li>观察：正确答案显示绿色，错误答案显示红色</li>
+                    <li>尝试再次点击选项（应该无法点击）</li>
+                    <li>点击"下一题"，再点击"上一题"返回</li>
+                    <li>观察：之前的答案状态仍然保留</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="feature">
+            <h2>✅ 功能2：测试页面可以返回首页</h2>
+            <p><strong>功能说明：</strong>在测试页面右上角添加"🏠 返回首页"按钮，随时可以退出测试。</p>
+            
+            <div class="comparison">
+                <div class="comparison-item before">
+                    <h3>❌ 之前</h3>
+                    <p>必须做完所有题目或刷新页面才能退出测试</p>
+                </div>
+                <div class="comparison-item after">
+                    <h3>✅ 现在</h3>
+                    <p>随时可以点击"返回首页"按钮退出，更加灵活</p>
+                </div>
+            </div>
+
+            <div class="test-steps">
+                <strong>🧪 测试步骤：</strong>
+                <ol>
+                    <li>进入任意测试</li>
+                    <li>查看右上角是否有"🏠 返回首页"按钮</li>
+                    <li>点击该按钮</li>
+                    <li>观察：弹出确认对话框"确定要返回首页吗？当前进度将不会保存。"</li>
+                    <li>点击"取消"：留在当前页面</li>
+                    <li>再次点击"返回首页"，点击"确定"</li>
+                    <li>观察：成功返回首页</li>
+                </ol>
+            </div>
+        </div>
+
+        <div style="background: #e7f3ff; border-left: 4px solid #2196F3; padding: 1.5rem; margin: 2rem 0; border-radius: 5px;">
+            <h3 style="color: #2196F3; margin-bottom: 0.5rem;">💡 提示</h3>
+            <ul style="margin-left: 1.5rem; line-height: 2;">
+                <li>答题后选项会自动禁用，防止重复点击</li>
+                <li>返回首页会丢失当前进度，请注意保存</li>
+                <li>正确答案有轻微放大动画</li>
+                <li>错误答案有左右摇晃动画</li>
+                <li>移动端返回按钮在进度条下方显示</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="index.html" class="btn">🚀 开始测试新功能</a>
+            <a href="UPDATE_LOG.md" class="btn btn-secondary">📖 查看更新日志</a>
+        </div>
+
+        <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #ddd;">
+            <h3 style="margin-bottom: 1rem;">📦 需要更新的文件</h3>
+            <p>如果要部署到GitHub Pages，请上传以下文件：</p>
+            <ul style="margin-left: 2rem; line-height: 2; margin-top: 1rem;">
+                <li><code>index.html</code> - 添加了返回首页按钮</li>
+                <li><code>app.js</code> - 添加了答题反馈和返回首页逻辑</li>
+                <li><code>styles.css</code> - 添加了新的样式和动画</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem; color: #999;">
+            <p>更新时间：2026年1月21日</p>
+            <p>版本：v1.1</p>
+        </div>
+    </div>
+</body>
+</html>
+
